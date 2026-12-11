@@ -1,22 +1,42 @@
-# Browser Agent Skill
+# Browser Operator: Read, Act, Verify, Repeat
 
-Operate a web browser as an agent: navigate, read page state, click, fill forms, and verify outcomes without guessing.
+A Muse skill for driving a real browser carefully: read the page, act on
+what is actually labelled, then read again to prove the result. Built for
+logged-in sites, forms, dashboards, uploads, and live status checks where
+guessing is expensive.
 
-## When to use
+## Send the operator when
 
-- A task needs a logged-in website, form, or multi-step web flow
-- Page content only appears after clicks or scrolling
-- User asks to check a live price, status, or dashboard
-- A download, upload, or posting flow must be completed in a browser
+- A task lives behind a login, a tab, a scroll, or a multi-step form.
+- A live price, release status, or dashboard state must be checked as the
+  user sees it, not from a stale text fetch.
+- Files must be uploaded or downloaded and then verified by name and size.
+- A posting, booking, or checkout flow needs a human-approved final step.
 
-## How to use
+## Briefing a browser task
 
-Copy `SKILL.md` into a Muse chat, or install this folder as a skill in Muse, Claude, ChatGPT, Gemini, or Cursor. Follow the workflow steps in order and ask for approval at key points before publishing, sending, paying, deleting, or installing anything.
+1. Install this folder as a skill, or paste `SKILL.md` into a Muse chat.
+2. Name the site, the exact account, and what success looks like.
+3. State stop conditions: what needs approval before it happens.
+4. Let the operator work in read-act-verify steps and report evidence.
+5. Expect blockers, captchas, and login walls reported exactly as shown.
 
-## Original development
+Example prompt: "Check whether the latest AkunHub release is really
+published: read the tag, asset list, and newest workflow run, then report
+only what you saw."
 
-This is a clean rewrite in original words, developed for Muse work (video, AkunHub app, social content, and agent work). It is not a 100 percent copy of the original skill. See `CREDITS.md` for the original source.
+## Safety posture
 
-## License
+No payment, send, delete, or publish without explicit approval; credentials
+and codes only through the approved secure flow; unknown submit outcomes
+are investigated before any retry; rate limits are hard stops.
+
+## Provenance
+
+Written fresh in original wording for Muse browser work, from GitHub
+publishing checks to social posting flows. `CREDITS.md` records the source
+that inspired it, with attribution kept intact.
+
+## MIT licence note
 
 MIT — see `LICENSE`.
